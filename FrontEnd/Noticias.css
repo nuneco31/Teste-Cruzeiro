@@ -1,0 +1,88 @@
+body {
+    background-color: #f5f5dc; /* bege claro */
+    color: #222;               /* cor do texto padrão */
+    font-family: Arial, sans-serif; /* fonte agradável */
+    margin: 0;
+    padding: 0;
+}
+
+h3 {
+    text-align: center;
+}
+
+h4 {
+    font-size: 130%;
+    /* aumenta o tamanho da letra em 30% */
+    text-align: center;
+    /* centraliza o texto */
+}
+
+/* Centraliza o título e a legenda da raposa */
+section {
+    text-align: center;
+    /* centraliza todo o conteúdo da seção */
+    margin: 20px 0;
+    /* dá um espaçamento acima e abaixo */
+}
+
+section h4 {
+    font-size: 22px;
+    /* tamanho da legenda */
+    color: darkblue;
+    /* cor azul Cruzeiro */
+    margin-bottom: 10px;
+    /* espaço entre legenda e imagem */
+}
+
+section img {
+    width: 300px;
+    /* tamanho da imagem */
+    border-radius: 10px;
+    /* bordas arredondadas (opcional) */
+}
+
+footer {
+    text-align: center;
+}
+
+header {
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    /* faz as linhas se unirem */
+    width: 80%;
+    /* opcional: largura da tabela */
+    margin: 20px auto;
+    /* centraliza a tabela */
+}
+
+/* Cabeçalho da tabela em azul ciano */
+
+
+table th {
+    color: rgb(0, 0, 0);          /* cor da letra */
+    font-weight: bold;    /* deixa em negrito */
+    text-align: center;   /* centraliza o texto */
+    padding: 8px;         /* espaço interno */
+    background-color: rgb(203, 233, 243);
+}
+
+/* Bordas e estilo da tabela (opcional) */
+table {
+    border-collapse: collapse; /* remove espaços entre células */
+    width: 80%;                /* largura da tabela */
+    margin: 20px auto;         /* centraliza a tabela */
+}
+
+table, th, td {
+    border: 1px solid black;   /* borda preta para todas as células */
+}
+
+td {
+    padding: 8px;              /* espaçamento interno das células */
+    text-align: center;        /* centraliza os dados */
+}
+main{text-align: center;}
+aside{text-align: center;}
